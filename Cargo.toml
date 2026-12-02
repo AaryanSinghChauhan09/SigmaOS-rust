@@ -2,9 +2,14 @@
 name = "sigmaos-rust"
 version = "0.1.0"
 edition = "2021"
-description = "SigmaOS SigmaOS-arch-rust component - SigmaOS component"
-license = "MIT"
-repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-arch-rust"
+license = "GPL-3.0-or-later"
+description = "Rust toolchain manifest parsing and resolution for SigmaOS"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-rust"
+
+[lib]
+path = "src/lib.rs"
 
 [dependencies]
-thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+thiserror = "1"

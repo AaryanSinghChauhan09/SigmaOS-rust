@@ -1,16 +1,11 @@
-# SigmaOS-arch-rust
+# SigmaOS-rust
 
-SigmaOS component repository
+Rust toolchain management for SigmaOS: parses `.rust-toolchain.toml`
+manifests (channel, targets, profile, components), resolves install
+plans, and discovers the applicable manifest by walking up from a
+project directory.
 
-- **Category:** Components
-- **Engine:** component
-- **Language:** Rust
+## See Also
 
-## Build & Test
-
-```sh
-cargo build
-cargo test
-```
-
-Part of the SigmaOS multi-repository component ecosystem.
+- [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [tools-sigmaos.sh](tools-sigmaos.sh) — interconnect script for SigmaOS components

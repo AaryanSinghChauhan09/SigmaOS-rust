@@ -1,16 +1,25 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
 [component]
-name = "SigmaOS-arch-rust"
-tier = 2
-stability = "scaffold"
-language = "rust"
-description = "SigmaOS component repository"
-upstream = []
+name = "sigmaos-rust"
+kind = "toolchain"
+version = "0.1.0"
+format = "cargo"
+id = "sigmaos-rust"
+license = "GPL-3.0-or-later"
+description = "Rust toolchain manifest parsing, channel/profile/target resolution, and toolchain discovery for SigmaOS."
+
+[component.metadata]
+category = "toolchain"
+branch = "main"
+docs = "github-wiki"
 
 [contract]
-provides = ["component"]
+provides = ["rust-toolchain-manifest", "toolchain-resolution"]
 depends_on = []
 
 [maturity]
-status = "Implemented"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "9 unit tests covering channel parsing, manifest forms, component resolution, and manifest discovery"
