@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rust-maintenance
-description: Maintain SigmaOS-rust (toolchain): Rust toolchain manifest parsing, channel/profile/target resolution, and toolchain discovery for SigmaOS.
+description: "Maintain SigmaOS-rust (toolchain): Rust toolchain manifest parsing, channel/profile/target resolution, and toolchain discovery for SigmaOS."
 ---
 
 # SigmaOS-rust Maintenance & Parity Skill
