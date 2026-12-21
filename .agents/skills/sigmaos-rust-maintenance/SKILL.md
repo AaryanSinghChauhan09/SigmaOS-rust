@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-rust` code, tests, manifests, or docu
 | **Category** | toolchain |
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "rust-toolchain-manifest", "toolchain-resolution" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Beta
+- **Test Evidence:** 9 unit tests covering channel parsing, manifest forms, component resolution, and manifest discovery
+- **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
+- **CI Workflows:** ci.yml, component-ci.yml, test.yml
+- **Git State:** `main` @ 78c8fcc; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
