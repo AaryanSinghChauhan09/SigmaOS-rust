@@ -9,7 +9,7 @@
 - **Component Metadata:** Name `sigmaos-rust` · Version `0.1.0` · Kind `toolchain` · Category `toolchain`
 - **Declared Maturity:** `Beta` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
 - **Test Evidence:** 9 unit tests covering channel parsing, manifest forms, component resolution, and manifest discovery
-- **Next Milestone:** Not recorded in COMPONENT.toml
+- **Next Milestone:** Tracked under `## What's next` below
 - **Primary Language & Build:** `Rust` (`Cargo.toml`)
 - **Codebase Footprint:** 3 source file(s), 535 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: Yes
 - **Rust Safety Guard:** Yes (`#![forbid(unsafe_code)]` present)
