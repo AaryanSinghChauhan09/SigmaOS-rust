@@ -4,7 +4,7 @@ Rust toolchain manifest parsing, channel/profile/target resolution, and toolchai
 
 ## Component contract
 
-- **Provides:** rust-toolchain-manifest, toolchain-resolution
+- **Provides:** `rust-toolchain-manifest`, `toolchain-resolution`
 - **Maturity:** Beta
 
 ## Engineering principles
