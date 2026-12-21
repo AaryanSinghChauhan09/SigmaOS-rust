@@ -4,7 +4,7 @@ Rust toolchain manifest parsing, channel/profile/target resolution, and toolchai
 
 ## Overview
 
-`SigmaOS-rust` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-rust` — Rust toolchain manifest parsing, channel/profile/target resolution, and toolchain discovery for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
