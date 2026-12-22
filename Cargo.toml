@@ -3,7 +3,7 @@ name = "sigmaos-rust"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Rust toolchain manifest parsing and resolution for SigmaOS"
+description = "Rust toolchain manifest parsing, channel/profile/target resolution, and toolchain discovery for SigmaOS."
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-rust"
 
 [lib]
