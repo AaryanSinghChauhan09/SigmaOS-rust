@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-rust"
+name = "SigmaOS-rust"
 kind = "toolchain"
 version = "0.1.0"
 format = "cargo"
